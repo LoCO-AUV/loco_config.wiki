@@ -1,0 +1,1 @@
+The StereoPi is being considered as a one-tube setero camera option. More information about StereoPi in general can be found [here](https://stereopi.com/), but no documentation for integration or mounting in LoCO is available yet, because we have not done it.
