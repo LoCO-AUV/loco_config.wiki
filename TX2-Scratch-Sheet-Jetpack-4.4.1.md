@@ -13,3 +13,9 @@ On Host (18.04)
 * Select Jetpack 4.4.1. 
 * Download Orbitty Jetpack 4.4.1 support packages: https://connecttech.com/product/orbitty-carrier-for-nvidia-jetson-tx2-tx1/, under TX2 section (not TX2 4GB or TX2i).
 
+
+For Jetson
+
+https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform/index.html
+https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform-release-notes/tf-jetson-rel.html#tf-jetson-rel
+ sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v44 tensorflow==1.15.4+nv20.12
