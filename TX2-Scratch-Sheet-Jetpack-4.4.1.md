@@ -18,4 +18,12 @@ For Jetson
 
 https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform/index.html
 https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform-release-notes/tf-jetson-rel.html#tf-jetson-rel
- sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v44 tensorflow==1.15.4+nv20.12
+sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v44 tensorflow==1.15.4+nv20.12
+
+building ros packages
+
+issue where /usr/include/opencv4 is expected to be /usr/include/opencv.  Just make a symbolic link using sudo ln -s /usr/include/opencv4 /usr/include/opencv
+
+update ar_recog to opencv+2 support.
+
+
