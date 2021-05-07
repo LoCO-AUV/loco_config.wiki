@@ -1,5 +1,5 @@
 # Power Circuit Diagram
-![Power Circuit Diagram](../raw/main/img/powerCircuitDiagram.jpg)
+![Power Circuit Diagram](../raw/main/img/powerCircuitDiagram_1-1.jpg)
 The Power Circuit is comprised of three discrete components: the toggle circuit and the left and right power harnesses.
 ## Toggle Circuit
 ![Toggle Circuit](../raw/main/img/toggleCircuit.jpg)
