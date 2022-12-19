@@ -16,7 +16,7 @@ currents will not be manipulating the tether, but still be careful to keep an ey
 ### Remote Control
 
 To use remote control, make sure that your laptop is connected via Ethernet to the robot, then connect a **wired Logitech
-controller** to your laptop. Simply run `rosrun joy joy_node`, and you will be able to use the controller.
+controller** to your laptop. Simply run `roslaunch loco_teleop joy_teleop.launch`, and you will be able to use the controller.
 
 #### Control scheme:
 
