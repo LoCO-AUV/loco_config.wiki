@@ -16,7 +16,9 @@ currents will not be manipulating the tether, but still be careful to keep an ey
 ### Teleoperation
 
 To use remote control, make sure that your laptop is connected via Ethernet to the robot, then connect a **wired Logitech
-controller** to your laptop. Simply run `roslaunch loco_teleop joy_teleop.launch`, and you will be able to use the controller. This launch file runs both the `joy_node` which allows the controller's messages to be published into ROS and the `pycontroller.py` from the loco_teleop package which turns the joystick positions into loco_pilot/Command messages. The Pixhawk must be armed and mavros must be running for teleop to work, so check that the big light on the Pixhawk is solid blue if you're having issues.
+controller** to your laptop. Simply run `roslaunch loco_teleop joy_teleop.launch`, and you will be able to use the controller. 
+
+This launch file runs both the `joy_node` which allows the controller's messages to be published into ROS and the `pycontroller.py` from the loco_teleop package which turns the joystick positions into loco_pilot/Command messages. The Pixhawk must be armed and mavros must be running for teleop to work, so check that the big light on the Pixhawk is solid blue if you're having issues.
 
 #### Control scheme:
 
