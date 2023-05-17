@@ -14,6 +14,7 @@ Please note that, as you can find in the [License information](License-Informati
 ### Assembly Instructions
 The construction of the physical components of LoCO is somewhat non-ordered. You can do things in whatever order you want for the most part, though some things will depend on others. 
 
+* [Design Improvements](Design-Improvements)
 * [Parts List](https://docs.google.com/spreadsheets/d/11RAL1izb-2vowIL02kaq4gF_TOTkj6Aj5-3dBDbLE1U/edit?usp=sharing)
 * [Fabricating Mounting Structures (General Instructions)](Fabricating-Structures)
   * [Internal Structures](Fabricating-Internal-Structures)
