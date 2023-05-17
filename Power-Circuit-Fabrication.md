@@ -93,7 +93,7 @@ Solder a 6 inch length of yellow 22 AWG wire to the Gate pin of the Mosfet.
 
 **Step 7**
 
-Use electrical tape to insulate the pins of the Mosfet.
+The recommended assembly method is to apply a generous amount hot glue to the pins and connected wires instead of using electrical tape. The hot glue will help reduce strain on the Mosfet pins. See [Design Improvements](Design-Improvements). The following pictures use electrical tape instead of hot glue.
 
 ![](../raw/main/img/harnessStep11.jpg)
 
