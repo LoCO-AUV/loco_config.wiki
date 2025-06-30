@@ -124,11 +124,11 @@ Finally, solder the harness into the appropriate PDB.
 # BlueRobotics Switch Alternative
 While the magnetic switch works, there are known issues. Specifically, after some time, the REED switch burns out and the ICs will stop functioning. A more reliable configuration relies on the BlueRobotics switch through an M10 penetrator hole. This is shown in the image below.
 
-![](https://github.umn.edu/loco-auv/loco_config/blob/master/img/LoCO_BlueRobotics_Turn_Knob_Switch_with_Description.png)
+![](https://github.com/LoCO-AUV/loco_config/blob/main/img/LoCO_BlueRobotics_Turn_Knob_Switch_with_Description.png)
 
 # Alternative Wiring Diagram
 To use a [BlueRobotics turn-knob switch](https://bluerobotics.com/store/comm-control-power/switch/switch-10-5a-r1/) to power the LoCO system, select an available penetrator slot in the flange. We recommend the port or left tube, since this tube already has the infrastructure for wiring. The figure below shows the wiring diagram to use. 
 
-![](https://github.umn.edu/MiniBot/minibot/blob/master/img/LoCO_BlueRobotics_Switch_Diagram.png)
+![](https://github.com/LoCO-AUV/loco_config/blob/main/img/LoCO_BlueRobotics_Switch_Diagram.png)
 
 It is important to know that there should be a common ground between the tubes. This ensures proper voltage levels across the tubes and prevents unexpected behaviors. In the figure, the MOSFET is labeled with gate (G), drain (D), and source (S). The gates must be connected together, in line with the Blue Robotics switch. The battery grounds should also be connected.
