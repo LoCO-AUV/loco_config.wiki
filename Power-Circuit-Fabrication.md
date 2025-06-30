@@ -1,3 +1,5 @@
+** NOTE ** As of January 2025, we recommend using the BlueRobotics turn knob switch instead of creating the magnetic switch. The description of integrating the turn knob switch is at the bottom of this page.
+
 # Power Circuit Diagram
 ![Power Circuit Diagram](../raw/main/img/powerCircuitDiagram_1-1.jpg)
 The Power Circuit is comprised of three discrete components: the toggle circuit and the left and right power harnesses.
