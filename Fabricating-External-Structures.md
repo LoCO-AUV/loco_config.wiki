@@ -1,3 +1,5 @@
+**NOTE** As of January 2025, we recommend the skeletonized parts shown at the bottom of this page.
+
 The list of external structure parts needed for LoCO is below. Using the tips from the [general fabrication instructions page](Fabricating-Structures), fabricate these parts with a 3D printer and laser cutter, then have them prepared for assembly into the full robot (instructions for which follow later).
 
 # 3D Printed Parts
@@ -25,3 +27,22 @@ STL - [Thruster Mount](../blob/main/models/STLs/ThrusterMount.STL)
 <img src="../raw/main/models/images/ThrusterMount.PNG" alt=""/>
 
 Attaches to the T100 thrusters with M3 screws and attaches to the frame of the robot with 1/4-20 bolts.
+
+# Alternative Using Skeletonized Parts and Heatsets
+The reasons for these parts are
+1. They are more robust. The curvature reduces strain on the T-Bar when lifting from the aft-section.
+2. The T-Bar provides a 1/4-20 heatset slot for using an eye bolt, which can be configured to clip the tether to the T-Bar, reducing strain on the penetrator connection.
+3. M6 heatset inserts are easier to deploy in the field.
+4. The honeycomb structure is very strong and permits water passthrough, which minimizes the amount of water absorbed by the 3D material.
+
+### x 1 Honeycomb T-Bar
+CAD - []
+STL - []
+
+### x 2 Central Supports
+CAD - []
+STL - []
+
+### x 3 Thruster Mounts
+CAD - []
+STL - []
