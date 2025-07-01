@@ -95,8 +95,8 @@ A labeled view is shown below. There are four primary sections that need to be p
 
 
 ### 2 x Jetson/Raspberry Pi Sections
-CAD - [Jetson Section](https://github.umn.edu/loco-auv/loco_config/blob/main/models/SolidWorks/LoCO_Jetson_Section.SLDPRT)  
-STL - [Jetson Section](https://github.umn.edu/loco-auv/loco_config/blob/main/models/STLs/LoCO_Jetson_Section.STL)
+CAD - [Jetson Section](https://github.com/LoCO-AUV/loco_config/tree/main/models/SolidWorks/LoCO_Jetson_Section.SLDPRT)  
+STL - [Jetson Section](https://github.com/LoCO-AUV/loco_config/tree/main/models/STLs/LoCO_Jetson_Section.STL)
 
 ![](https://github.com/LoCO-AUV/loco_config/blob/main/img/LoCO_Jetson_Section.png)
 
@@ -106,8 +106,8 @@ This part houses the Jetson and Raspberry Pi in both the left and right tubes. I
 * x 4 M3 x 16 mm screws 
 
 ### 2 x Battery Sections
-CAD - [Battery Section](https://github.umn.edu/loco-auv/loco_config/blob/main/models/SolidWorks/LoCO_Battery_Section.SLDPRT)  
-STL - [Battery Section](https://github.umn.edu/loco-auv/loco_config/blob/main/models/STLs/LoCO_Battery_Section.STL)
+CAD - [Battery Section](https://github.com/LoCO-AUV/loco_config/tree/main/models/SolidWorks/LoCO_Battery_Section.SLDPRT)  
+STL - [Battery Section](https://github.com/LoCO-AUV/loco_config/tree/main/models/STLs/LoCO_Battery_Section.STL)
 
 ![](https://github.com/LoCO-AUV/loco_config/blob/main/img/LoCO_Battery_Section.png)
 
@@ -118,8 +118,8 @@ This part houses the batteries in both the left and right tubes. It interfaces w
 * x 4 M3 heatset inserts
 
 ### 2 x HREye Teensy Sections
-CAD - [Teensy Fore Section](https://github.com/LoCO-AUV/loco_config/blob/main/models/SolidWorks/LoCO_Teensy_HREye_Fore_Section.SLDPRT)  
-STL - [Teensy Fore Section](https://github.com/LoCO-AUV/loco_config/blob/main/models/STLs/LoCO_Teensy_HREye_Fore_Section.STL)
+CAD - [Teensy Fore Section](https://github.com/LoCO-AUV/loco_config/tree/main/models/SolidWorks/LoCO_Teensy_HREye_Fore_Section.SLDPRT)  
+STL - [Teensy Fore Section](https://github.com/LoCO-AUV/loco_config/tree/main/models/STLs/LoCO_Teensy_HREye_Fore_Section.STL)
 
 ![](https://github.com/LoCO-AUV/loco_config/blob/main/img/LoCO_Teensy_HREye_Fore_Section.png)
 
@@ -130,8 +130,8 @@ This part contains the HREye Teensy and Trinkets for controlling the HREye syste
 * x 4 M3 heatset inserts
 
 ### 2 x HREye Mounts
-CAD - [HREye Mounts](https://github.com/LoCO-AUV/loco_config/blob/main/models/SolidWorks/LoCO_HREye_Camera_Mount_New_Version_BlueRobotics_LowLight_Camera_Interface.SLDPRT)  
-STL - [HREye Mounts](https://github.com/LoCO-AUV/blob/main/models/SolidWorks/LoCO_HREye_Camera_Mount_New_Version_BlueRobotics_LowLight_Camera_Interface.SLT)
+CAD - [HREye Mounts](https://github.com/LoCO-AUV/loco_config/tree/main/models/SolidWorks/LoCO_HREye_Camera_Mount_New_Version_BlueRobotics_LowLight_Camera_Interface.SLDPRT)  
+STL - [HREye Mounts](https://github.com/LoCO-AUV/loco_config/tree/main/models/STLs/LoCO_HREye_Camera_Mount_New_Version_BlueRobotics_LowLight_Camera_Interface.SLT)
 
 ![](https://github.com/LoCO-AUV/loco_config/blob/main/img/LoCO_HREye_Camera_Mount_New_Version_BlueRobotics_LowLight_Camera_Interface.png)
 
