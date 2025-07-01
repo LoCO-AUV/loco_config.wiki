@@ -131,7 +131,7 @@ This part contains the HREye Teensy and Trinkets for controlling the HREye syste
 
 ### 2 x HREye Mounts
 CAD - [HREye Mounts](https://github.com/LoCO-AUV/loco_config/tree/main/models/SolidWorks/LoCO_HREye_Camera_Mount_New_Version_BlueRobotics_LowLight_Camera_Interface.SLDPRT)  
-STL - [HREye Mounts](https://github.com/LoCO-AUV/loco_config/tree/main/models/STLs/LoCO_HREye_Camera_Mount_New_Version_BlueRobotics_LowLight_Camera_Interface.SLT)
+STL - [HREye Mounts](https://github.com/LoCO-AUV/loco_config/blob/main/models/STLs/LoCO_HREye_Camera_Mount_New_Version_BlueRobotics_LowLight_Camera_Interface.STL)
 
 ![](https://github.com/LoCO-AUV/loco_config/blob/main/img/LoCO_HREye_Camera_Mount_New_Version_BlueRobotics_LowLight_Camera_Interface.png)
 
