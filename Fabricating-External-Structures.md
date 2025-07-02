@@ -28,7 +28,7 @@ STL - [Thruster Mount](../blob/main/models/STLs/ThrusterMount.STL)
 
 Attaches to the T100 thrusters with M3 screws and attaches to the frame of the robot with 1/4-20 bolts.
 
-# Alternative Using Skeletonized Parts and Heatsets
+# Alternative Using Skeletonized Parts and Heatset Inserts
 The reasons for these parts are
 1. They are more robust. The curvature reduces strain on the T-Bar when lifting from the aft-section.
 2. The T-Bar provides a 1/4-20 heatset slot for using an eye bolt, which can be configured to clip the tether to the T-Bar, reducing strain on the penetrator connection.
@@ -36,13 +36,13 @@ The reasons for these parts are
 4. The honeycomb structure is very strong and permits water passthrough, which minimizes the amount of water absorbed by the 3D material.
 
 ### x 1 Honeycomb T-Bar
-CAD - []
-STL - []
+Part - [LoCO_TBar](https://github.com/LoCO-AUV/loco_config/tree/main/models/SolidWorks/LoCO_TBar.SLDPRT)
+STL - [LoCO_TBar](https://github.com/LoCO-AUV/loco_config/blob/main/models/STLs/LoCO_TBar.STL)
 
 ### x 2 Central Supports
-CAD - []
-STL - []
+Part - [LoCO_CentralSupport](https://github.com/LoCO-AUV/loco_config/blob/main/models/SolidWorks/LoCO_CentralSupport.SLDPRT)
+STL - [LoCO_CentralSupport](https://github.com/LoCO-AUV/loco_config/blob/main/models/STLs/LoCO_CentralSupport.STL)
 
 ### x 3 Thruster Mounts
-CAD - []
-STL - []
+Part - [LoCO_ThrusterMount](https://github.com/LoCO-AUV/loco_config/blob/main/models/SolidWorks/LoCO_ThrusterMount.SLDPRT)
+STL - [LoCO_ThrusterMount](https://github.com/LoCO-AUV/loco_config/blob/main/models/STLs/LoCO_ThrusterMount.STL)
