@@ -37,21 +37,18 @@ The reasons for these parts are
 
 ### x 1 Honeycomb T-Bar
 Part - [LoCO_TBar](https://github.com/LoCO-AUV/loco_config/tree/main/models/SolidWorks/LoCO_TBar.SLDPRT)
-
 STL - [LoCO_TBar](https://github.com/LoCO-AUV/loco_config/blob/main/models/STLs/LoCO_TBar.STL)
 
 ![](https://github.com/LoCO-AUV/loco_config/blob/main/img/LoCO_TBar.png)
 
 ### x 2 Central Supports
 Part - [LoCO_CentralSupport](https://github.com/LoCO-AUV/loco_config/blob/main/models/SolidWorks/LoCO_CentralSupport.SLDPRT)
-
 STL - [LoCO_CentralSupport](https://github.com/LoCO-AUV/loco_config/blob/main/models/STLs/LoCO_CentralSupport.STL)
 
 ![](https://github.com/LoCO-AUV/loco_config/blob/main/img/LoCO_CentralSupport.png)
 
 ### x 3 Thruster Mounts
 Part - [LoCO_ThrusterMount](https://github.com/LoCO-AUV/loco_config/blob/main/models/SolidWorks/LoCO_ThrusterMount.SLDPRT)
-
 STL - [LoCO_ThrusterMount](https://github.com/LoCO-AUV/loco_config/blob/main/models/STLs/LoCO_ThrusterMount.STL)
 
 ![](https://github.com/LoCO-AUV/loco_config/blob/main/img/LoCO_ThrusterMount.png)
