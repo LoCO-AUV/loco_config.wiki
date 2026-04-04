@@ -5,7 +5,7 @@
 * [A Note On Names](A-Note-On-Names)
 ### Assembly Instructions
 * [Design Improvements](Design-Improvements)
-* [Parts List](https://docs.google.com/spreadsheets/d/11RAL1izb-2vowIL02kaq4gF_TOTkj6Aj5-3dBDbLE1U/edit?usp=sharing)
+* [Parts List](https://docs.google.com/spreadsheets/d/1UF_jpQzuP71kGxeTfRTbRIDmP1yKkJDs/edit?gid=354239271#gid=354239271)
 * [Fabricating Mounting Structures (General Instructions)](Fabricating-Structures)
   * [Internal Structures](Fabricating-Internal-Structures)
   * [External Structures](Fabricating-External-Structures)
